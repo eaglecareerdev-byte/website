@@ -1,0 +1,1406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Eagle Career — Premium Call Center Careers in Cairo</title>
+<meta name="description" content="Eagle Career — Discover the finest English Call Center opportunities in Cairo, Egypt." />
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          ink: '#0A0A0A',
+          ink2: '#141414',
+          ink3: '#1C1C1C',
+          gold: '#D4AF37',
+          goldlight: '#E8C866',
+          golddark: '#A8862A',
+          cream: '#F5F1E8',
+        },
+        fontFamily: {
+          sans: ['"Inter"', '-apple-system', 'BlinkMacSystemFont', '"SF Pro Display"', '"SF Pro Text"', 'system-ui', 'sans-serif'],
+        },
+      }
+    }
+  }
+</script>
+
+<style>
+  html { scroll-behavior: smooth; }
+  body {
+    /* iOS / Apple system font (SF Pro) — falls back to Inter on web */
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter", system-ui, -apple-system-segoe-ui, Roboto, sans-serif;
+    background: #0A0A0A;
+    color: #F5F1E8;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+    font-feature-settings: "kern", "liga", "calt";
+    letter-spacing: -0.011em;
+  }
+
+  /* Scroll progress */
+  .scroll-progress {
+    position: fixed; top: 0; left: 0;
+    height: 2px; width: 0%;
+    background: linear-gradient(90deg, #D4AF37, #E8C866);
+    z-index: 100;
+    transition: width 0.1s ease;
+    box-shadow: 0 0 10px rgba(212, 175, 55, 0.6);
+  }
+
+  /* Gold gradient text */
+  .gold-text {
+    background: linear-gradient(135deg, #F0D478 0%, #D4AF37 50%, #A8862A 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  /* Gold shimmer */
+  .gold-shimmer { position: relative; overflow: hidden; }
+  .gold-shimmer::before {
+    content: '';
+    position: absolute; top: 0; left: -100%;
+    width: 100%; height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+    transition: left 0.7s ease;
+  }
+  .gold-shimmer:hover::before { left: 100%; }
+
+  /* Premium job card */
+  .job-card {
+    background: linear-gradient(180deg, #141414 0%, #0E0E0E 100%);
+    border: 1px solid rgba(212, 175, 55, 0.12);
+    border-radius: 24px;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  .job-card::before {
+    content: '';
+    position: absolute; top: 0; left: 0; right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, #D4AF37, transparent);
+    opacity: 0.5;
+    transition: opacity 0.4s ease;
+  }
+  .job-card::after {
+    content: '';
+    position: absolute;
+    top: -50%; left: -50%;
+    width: 200%; height: 200%;
+    background: radial-gradient(circle at center, rgba(212, 175, 55, 0.08), transparent 40%);
+    opacity: 0;
+    transition: opacity 0.5s ease;
+    pointer-events: none;
+  }
+  .job-card:hover {
+    transform: translateY(-8px);
+    border-color: rgba(212, 175, 55, 0.4);
+    box-shadow: 
+      0 30px 60px -15px rgba(0, 0, 0, 0.6),
+      0 0 0 1px rgba(212, 175, 55, 0.2),
+      0 0 40px rgba(212, 175, 55, 0.1);
+  }
+  .job-card:hover::before { opacity: 1; }
+  .job-card:hover::after { opacity: 1; }
+
+  /* Gold button */
+  .btn-gold {
+    background: linear-gradient(135deg, #E8C866 0%, #D4AF37 100%);
+    color: #0F0F0F;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 14px rgba(212, 175, 55, 0.25);
+    position: relative;
+  }
+  .btn-gold:hover {
+    background: linear-gradient(135deg, #F0D478 0%, #E8C866 100%);
+    box-shadow: 0 8px 24px rgba(212, 175, 55, 0.45);
+    transform: translateY(-2px);
+  }
+
+  .btn-outline {
+    border: 1px solid rgba(212, 175, 55, 0.4);
+    color: #F5F1E8;
+    transition: all 0.3s ease;
+    background: transparent;
+  }
+  .btn-outline:hover {
+    border-color: #D4AF37;
+    background: rgba(212, 175, 55, 0.08);
+    color: #E8C866;
+  }
+
+  /* Filter pill */
+  .filter-pill {
+    border: 1px solid rgba(212, 175, 55, 0.2);
+    background: rgba(20, 20, 20, 0.6);
+    color: #F5F1E8;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+  }
+  .filter-pill:hover {
+    border-color: rgba(212, 175, 55, 0.5);
+    color: #E8C866;
+  }
+  .filter-pill.active {
+    background: linear-gradient(135deg, #E8C866 0%, #D4AF37 100%);
+    color: #0F0F0F;
+    border-color: #D4AF37;
+    font-weight: 600;
+    box-shadow: 0 4px 20px rgba(212, 175, 55, 0.3);
+  }
+
+  /* Search input */
+  .search-input {
+    background: rgba(20, 20, 20, 0.8);
+    border: 1px solid rgba(212, 175, 55, 0.15);
+    transition: all 0.3s ease;
+  }
+  .search-input:focus {
+    outline: none;
+    border-color: #D4AF37;
+    box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.12);
+    background: rgba(20, 20, 20, 1);
+  }
+
+  /* Detail row */
+  .detail-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 10px 0;
+    border-bottom: 1px dashed rgba(212, 175, 55, 0.08);
+  }
+  .detail-row:last-child { border-bottom: none; }
+  .detail-icon {
+    flex-shrink: 0;
+    width: 34px; height: 34px;
+    display: grid; place-items: center;
+    background: rgba(212, 175, 55, 0.06);
+    border: 1px solid rgba(212, 175, 55, 0.18);
+    border-radius: 10px;
+    color: #D4AF37;
+    transition: all 0.3s ease;
+  }
+  .job-card:hover .detail-icon {
+    background: rgba(212, 175, 55, 0.1);
+    border-color: rgba(212, 175, 55, 0.3);
+  }
+
+  /* Navbar */
+  .navbar {
+    backdrop-filter: blur(20px) saturate(180%);
+    -webkit-backdrop-filter: blur(20px) saturate(180%);
+    background: rgba(10, 10, 10, 0.72);
+    border-bottom: 1px solid rgba(212, 175, 55, 0.1);
+    transition: all 0.3s ease;
+  }
+  .navbar.scrolled {
+    background: rgba(10, 10, 10, 0.92);
+    border-bottom-color: rgba(212, 175, 55, 0.2);
+  }
+  .navbar.scrolled .nav-inner { padding-top: 0.75rem; padding-bottom: 0.75rem; }
+
+  .gold-divider {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, #D4AF37, transparent);
+    opacity: 0.3;
+  }
+
+  .ornament { width: 80px; height: 1px; background: linear-gradient(90deg, transparent, #D4AF37, transparent); }
+  .ornament-dot { width: 6px; height: 6px; background: #D4AF37; border-radius: 50%; box-shadow: 0 0 12px #D4AF37; }
+
+  /* Animations */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes pulse-gold {
+    0%, 100% { opacity: 0.4; }
+    50% { opacity: 0.8; }
+  }
+  .fade-up { animation: fadeUp 0.9s ease forwards; }
+  .fade-up-delay-1 { animation: fadeUp 0.9s ease 0.15s forwards; opacity: 0; }
+  .fade-up-delay-2 { animation: fadeUp 0.9s ease 0.3s forwards; opacity: 0; }
+  .fade-up-delay-3 { animation: fadeUp 0.9s ease 0.45s forwards; opacity: 0; }
+  .pulse-gold { animation: pulse-gold 3s ease-in-out infinite; }
+
+  /* Reveal on scroll */
+  .reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+  }
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* Background */
+  body::before {
+    content: '';
+    position: fixed; inset: 0;
+    background-image: 
+      radial-gradient(circle at 15% 10%, rgba(212, 175, 55, 0.06), transparent 40%),
+      radial-gradient(circle at 85% 85%, rgba(212, 175, 55, 0.04), transparent 40%),
+      radial-gradient(circle at 50% 50%, rgba(212, 175, 55, 0.02), transparent 60%);
+    pointer-events: none; z-index: 0;
+  }
+
+  /* Grid pattern */
+  body::after {
+    content: '';
+    position: fixed; inset: 0;
+    background-image: 
+      linear-gradient(rgba(212, 175, 55, 0.02) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(212, 175, 55, 0.02) 1px, transparent 1px);
+    background-size: 60px 60px;
+    pointer-events: none; z-index: 0;
+    mask-image: radial-gradient(ellipse at center, black 30%, transparent 80%);
+    -webkit-mask-image: radial-gradient(ellipse at center, black 30%, transparent 80%);
+  }
+
+  .mobile-menu { max-height: 0; overflow: hidden; transition: max-height 0.4s ease; }
+  .mobile-menu.open { max-height: 400px; }
+
+  ::-webkit-scrollbar { width: 8px; }
+  ::-webkit-scrollbar-track { background: #0A0A0A; }
+  ::-webkit-scrollbar-thumb { background: rgba(212, 175, 55, 0.3); border-radius: 10px; }
+  ::-webkit-scrollbar-thumb:hover { background: rgba(212, 175, 55, 0.5); }
+
+  /* Tag chip */
+  .tag-chip {
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 5px 12px;
+    font-size: 10px; font-weight: 600;
+    letter-spacing: 0.1em; text-transform: uppercase;
+    border-radius: 999px;
+    background: rgba(212, 175, 55, 0.08);
+    color: #E8C866;
+    border: 1px solid rgba(212, 175, 55, 0.25);
+  }
+  .tag-chip.student {
+    background: rgba(100, 200, 150, 0.08);
+    color: #8FE3B3;
+    border-color: rgba(100, 200, 150, 0.3);
+  }
+  .tag-chip.graduate {
+    background: rgba(212, 175, 55, 0.08);
+    color: #E8C866;
+    border-color: rgba(212, 175, 55, 0.25);
+  }
+
+  .benefit-item {
+    display: flex; align-items: flex-start; gap: 10px;
+    font-size: 13.5px; color: #d8d3c4; padding: 5px 0;
+  }
+  .benefit-item svg { flex-shrink: 0; margin-top: 3px; color: #D4AF37; }
+
+  /* Back to top */
+  .back-to-top {
+    position: fixed;
+    bottom: 30px; right: 30px;
+    width: 48px; height: 48px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #E8C866 0%, #D4AF37 100%);
+    color: #0F0F0F;
+    display: flex; align-items: center; justify-content: center;
+    cursor: pointer;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.3s ease;
+    z-index: 40;
+    box-shadow: 0 8px 20px rgba(212, 175, 55, 0.3);
+  }
+  .back-to-top.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  .back-to-top:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 28px rgba(212, 175, 55, 0.5);
+  }
+
+  /* Partner card */
+  .partner-card {
+    background: rgba(20, 20, 20, 0.6);
+    border: 1px solid rgba(212, 175, 55, 0.1);
+    border-radius: 16px;
+    padding: 28px;
+    text-align: center;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+  }
+  .partner-card:hover {
+    border-color: rgba(212, 175, 55, 0.3);
+    background: rgba(212, 175, 55, 0.04);
+    transform: translateY(-4px);
+  }
+
+  /* Step card */
+  .step-card {
+    background: linear-gradient(180deg, rgba(20,20,20,0.8), rgba(14,14,14,0.8));
+    border: 1px solid rgba(212, 175, 55, 0.15);
+    border-radius: 20px;
+    padding: 32px;
+    position: relative;
+    transition: all 0.4s ease;
+  }
+  .step-card:hover {
+    border-color: rgba(212, 175, 55, 0.4);
+    transform: translateY(-6px);
+  }
+  .step-number {
+    width: 56px; height: 56px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #E8C866, #D4AF37);
+    color: #0F0F0F;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.75rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 20px rgba(212, 175, 55, 0.25);
+  }
+
+  /* Hero orb */
+  .hero-orb {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(80px);
+    opacity: 0.3;
+    pointer-events: none;
+  }
+
+  /* Clean iOS-style headings */
+  h1, h2, h3, h4 {
+    letter-spacing: -0.025em;
+    font-weight: 700;
+  }
+</style>
+</head>
+<body class="relative">
+
+<!-- Scroll progress -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- ============ NAVBAR ============ -->
+<header class="navbar fixed top-0 left-0 right-0 z-50" id="navbar">
+  <div class="max-w-[1200px] mx-auto px-6 nav-inner transition-all py-4">
+    <div class="flex items-center justify-between">
+      <a href="#home" class="flex items-center gap-3 group">
+        <div class="relative w-11 h-11 rounded-full border border-gold/40 flex items-center justify-center group-hover:border-gold transition overflow-hidden">
+          <div class="absolute inset-0 bg-gradient-to-br from-gold/20 to-transparent opacity-0 group-hover:opacity-100 transition"></div>
+          <svg class="w-5 h-5 text-gold relative" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M12 2L4 7l2 10h12l2-10-8-5z"/>
+            <path d="M12 2v7M8 17l4-8 4 8"/>
+          </svg>
+        </div>
+        <div>
+          <div class="text-xl font-bold tracking-tight gold-text">Eagle Career</div>
+          <div class="text-[10px] uppercase tracking-[0.25em] text-cream/50 font-medium">Cairo · Egypt</div>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-10">
+        <a href="#home" class="text-sm text-cream/70 hover:text-gold transition tracking-wide font-medium">Home</a>
+        <a href="#jobs" class="text-sm text-cream/70 hover:text-gold transition tracking-wide font-medium">Job Offers</a>
+        <a href="#how" class="text-sm text-cream/70 hover:text-gold transition tracking-wide font-medium">How It Works</a>
+        <a href="#contact" class="text-sm text-cream/70 hover:text-gold transition tracking-wide font-medium">Contact</a>
+      </nav>
+
+      <a href="#jobs" class="hidden md:inline-flex btn-gold px-6 py-2.5 rounded-full text-sm font-semibold">
+        Browse Jobs
+      </a>
+
+      <button id="menuBtn" class="md:hidden text-cream p-2" aria-label="Menu">
+        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <div id="mobileMenu" class="mobile-menu md:hidden border-t border-gold/15">
+    <div class="max-w-[1200px] mx-auto px-6 py-4 flex flex-col gap-4">
+      <a href="#home" class="text-cream/80 hover:text-gold py-2 font-medium">Home</a>
+      <a href="#jobs" class="text-cream/80 hover:text-gold py-2 font-medium">Job Offers</a>
+      <a href="#how" class="text-cream/80 hover:text-gold py-2 font-medium">How It Works</a>
+      <a href="#contact" class="text-cream/80 hover:text-gold py-2 font-medium">Contact</a>
+    </div>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section id="home" class="relative pt-36 pb-24 md:pt-44 md:pb-32 overflow-hidden">
+  <div class="hero-orb pulse-gold" style="width: 400px; height: 400px; background: #D4AF37; top: -100px; left: -100px;"></div>
+  <div class="hero-orb pulse-gold" style="width: 500px; height: 500px; background: #D4AF37; bottom: -200px; right: -150px; animation-delay: 1.5s;"></div>
+
+  <div class="max-w-[1200px] mx-auto px-6 text-center relative z-10">
+
+    <div class="flex items-center justify-center gap-4 mb-8 fade-up">
+      <span class="ornament"></span>
+      <span class="ornament-dot"></span>
+      <span class="ornament"></span>
+    </div>
+
+    <p class="text-xs uppercase tracking-[0.4em] text-gold/80 mb-6 fade-up font-semibold">
+      ✦ Premium Recruitment · Cairo ✦
+    </p>
+
+    <h1 class="text-5xl md:text-7xl lg:text-[5.5rem] font-bold leading-[1.05] mb-8 fade-up-delay-1 tracking-tight">
+      Find the <span class="gold-text">Best</span><br/>
+      English Call Center<br/>
+      <span class="text-cream/90">Opportunities in Cairo.</span>
+    </h1>
+
+    <p class="max-w-2xl mx-auto text-base md:text-lg text-cream/60 leading-relaxed mb-10 fade-up-delay-2 font-normal">
+      Curated positions with the world's leading BPO companies. Premium salaries,
+      world-class benefits, and careers that elevate your future — all in one elegant place.
+    </p>
+
+    <div class="flex flex-col sm:flex-row items-center justify-center gap-4 fade-up-delay-3">
+      <a href="#jobs" class="btn-gold gold-shimmer px-8 py-4 rounded-full text-sm tracking-wider font-semibold">
+        EXPLORE OPPORTUNITIES
+      </a>
+      <a href="#how" class="btn-outline px-8 py-4 rounded-full text-sm tracking-wider font-semibold">
+        HOW IT WORKS
+      </a>
+    </div>
+
+    <!-- Stats -->
+    <div class="grid grid-cols-3 gap-6 md:gap-12 max-w-3xl mx-auto mt-20 pt-12 border-t border-gold/15">
+      <div>
+        <div class="text-3xl md:text-4xl gold-text font-bold tracking-tight" data-count="16">0</div>
+        <div class="text-xs uppercase tracking-[0.2em] text-cream/50 mt-2 font-medium">Active Offers</div>
+      </div>
+      <div>
+        <div class="text-3xl md:text-4xl gold-text font-bold tracking-tight" data-count="12">0</div>
+        <div class="text-xs uppercase tracking-[0.2em] text-cream/50 mt-2 font-medium">Top Companies</div>
+      </div>
+      <div>
+        <div class="text-3xl md:text-4xl gold-text font-bold tracking-tight">28K</div>
+        <div class="text-xs uppercase tracking-[0.2em] text-cream/50 mt-2 font-medium">Max Salary EGP</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="gold-divider max-w-[1200px] mx-auto"></div>
+
+<!-- ============ TRUSTED PARTNERS ============ -->
+<section class="py-20 relative">
+  <div class="max-w-[1200px] mx-auto px-6">
+    <div class="text-center mb-12 reveal">
+      <p class="text-xs uppercase tracking-[0.3em] text-gold/80 mb-4 font-semibold">Trusted Partners</p>
+      <h2 class="text-3xl md:text-4xl font-bold tracking-tight">
+        Work With <span class="gold-text">Industry Leaders</span>
+      </h2>
+    </div>
+
+    <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-4 reveal">
+      <div class="partner-card">
+        <div class="text-lg gold-text font-bold">Teleperformance</div>
+      </div>
+      <div class="partner-card">
+        <div class="text-lg gold-text font-bold">Concentrix</div>
+      </div>
+      <div class="partner-card">
+        <div class="text-lg gold-text font-bold">TTEC</div>
+      </div>
+      <div class="partner-card">
+        <div class="text-lg gold-text font-bold">Sutherland</div>
+      </div>
+      <div class="partner-card">
+        <div class="text-lg gold-text font-bold">Eclerx</div>
+      </div>
+      <div class="partner-card">
+        <div class="text-lg gold-text font-bold">Octopus</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="gold-divider max-w-[1200px] mx-auto"></div>
+
+<!-- ============ FILTERS ============ -->
+<section id="filters" class="py-16 md:py-20">
+  <div class="max-w-[1200px] mx-auto px-6">
+
+    <div class="text-center mb-12 reveal">
+      <p class="text-xs uppercase tracking-[0.3em] text-gold/80 mb-4 font-semibold">Discover</p>
+      <h2 class="text-4xl md:text-5xl font-bold tracking-tight">
+        Browse <span class="gold-text">Opportunities</span>
+      </h2>
+      <p class="text-cream/50 mt-4 max-w-xl mx-auto">
+        Filter by your profile and find the perfect role that matches your ambitions.
+      </p>
+    </div>
+
+    <!-- Category pills -->
+    <div class="flex flex-wrap justify-center gap-3 mb-10 reveal">
+      <button data-filter="all" class="filter-pill active px-6 py-2.5 rounded-full text-sm font-semibold">
+        All Jobs
+      </button>
+      <button data-filter="students" class="filter-pill px-6 py-2.5 rounded-full text-sm font-semibold">
+        🎓 For Students
+      </button>
+      <button data-filter="graduates" class="filter-pill px-6 py-2.5 rounded-full text-sm font-semibold">
+        🎖️ For Graduates
+      </button>
+    </div>
+
+    <!-- Search inputs -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 max-w-4xl mx-auto reveal">
+      <div class="relative">
+        <svg class="absolute left-4 top-1/2 -translate-y-1/2 w-4 h-4 text-gold/60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+        </svg>
+        <input id="searchTitle" type="text" placeholder="Search by job title..."
+               class="search-input w-full pl-11 pr-4 py-3.5 rounded-full text-sm text-cream placeholder-cream/40"/>
+      </div>
+      <div class="relative">
+        <svg class="absolute left-4 top-1/2 -translate-y-1/2 w-4 h-4 text-gold/60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M3 21h18M5 21V7l7-4 7 4v14"/>
+        </svg>
+        <input id="searchCompany" type="text" placeholder="Search by company..."
+               class="search-input w-full pl-11 pr-4 py-3.5 rounded-full text-sm text-cream placeholder-cream/40"/>
+      </div>
+      <div class="relative">
+        <svg class="absolute left-4 top-1/2 -translate-y-1/2 w-4 h-4 text-gold/60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+        </svg>
+        <input id="searchSalary" type="text" placeholder="Search by salary..."
+               class="search-input w-full pl-11 pr-4 py-3.5 rounded-full text-sm text-cream placeholder-cream/40"/>
+      </div>
+    </div>
+
+    <div class="text-center mt-8">
+      <p id="resultCount" class="text-xs uppercase tracking-[0.2em] text-cream/50 font-medium">
+        Showing <span class="text-gold">16</span> opportunities
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ JOBS GRID ============ -->
+<section id="jobs" class="pb-20">
+  <div class="max-w-[1200px] mx-auto px-6">
+
+    <div id="sectionHeader" class="text-center mb-10 hidden">
+      <div class="inline-flex items-center gap-3 px-6 py-3 rounded-full border border-gold/30 bg-gold/5">
+        <span id="sectionIcon" class="text-xl"></span>
+        <span id="sectionTitle" class="text-2xl gold-text font-bold"></span>
+      </div>
+      <p id="sectionSubtitle" class="text-sm text-cream/50 mt-4 max-w-xl mx-auto"></p>
+    </div>
+
+    <div id="jobsGrid" class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+      <!-- Cards injected by JS -->
+    </div>
+
+    <div id="noResults" class="hidden text-center py-20">
+      <div class="w-16 h-16 mx-auto mb-6 rounded-full border border-gold/30 flex items-center justify-center">
+        <svg class="w-7 h-7 text-gold/60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+        </svg>
+      </div>
+      <p class="text-2xl text-cream/80 mb-2 font-bold">No matching opportunities</p>
+      <p class="text-sm text-cream/50">Try adjusting your filters or search terms.</p>
+    </div>
+  </div>
+</section>
+
+<div class="gold-divider max-w-[1200px] mx-auto"></div>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section id="how" class="py-20 md:py-28">
+  <div class="max-w-[1200px] mx-auto px-6">
+    <div class="text-center mb-16 reveal">
+      <p class="text-xs uppercase tracking-[0.3em] text-gold/80 mb-4 font-semibold">Simple Process</p>
+      <h2 class="text-4xl md:text-5xl font-bold tracking-tight">
+        How It <span class="gold-text">Works</span>
+      </h2>
+      <p class="text-cream/50 mt-4 max-w-xl mx-auto">
+        Three simple steps to land your dream career with top international companies.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+      <div class="step-card reveal">
+        <div class="step-number">1</div>
+        <h3 class="text-2xl mb-3 text-cream font-bold">Browse Offers</h3>
+        <p class="text-sm text-cream/60 leading-relaxed">
+          Explore our curated selection of premium call center positions. Filter by your profile — student or graduate.
+        </p>
+      </div>
+
+      <div class="step-card reveal">
+        <div class="step-number">2</div>
+        <h3 class="text-2xl mb-3 text-cream font-bold">Apply Instantly</h3>
+        <p class="text-sm text-cream/60 leading-relaxed">
+          Click the Apply button on any offer. A WhatsApp message opens automatically with the job details pre-filled.
+        </p>
+      </div>
+
+      <div class="step-card reveal">
+        <div class="step-number">3</div>
+        <h3 class="text-2xl mb-3 text-cream font-bold">Get Hired</h3>
+        <p class="text-sm text-cream/60 leading-relaxed">
+          Our recruitment team responds within 24 hours to guide you through the interview and onboarding process.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="gold-divider max-w-[1200px] mx-auto"></div>
+
+<!-- ============ APPLY CTA ============ -->
+<section id="apply" class="py-20 md:py-28">
+  <div class="max-w-[1000px] mx-auto px-6">
+    <div class="relative rounded-3xl p-10 md:p-16 text-center overflow-hidden border border-gold/25"
+         style="background: linear-gradient(135deg, rgba(212,175,55,0.08) 0%, rgba(10,10,10,0.95) 100%);">
+      <div class="absolute inset-0 opacity-20" style="background: radial-gradient(circle at 50% 0%, #D4AF37, transparent 60%);"></div>
+
+      <div class="relative z-10">
+        <p class="text-xs uppercase tracking-[0.3em] text-gold mb-5 font-semibold">Ready to Begin?</p>
+        <h2 class="text-4xl md:text-5xl font-bold mb-6 tracking-tight">
+          Your <span class="gold-text">Premium Career</span><br/>Starts Here.
+        </h2>
+        <p class="max-w-xl mx-auto text-cream/60 mb-10 leading-relaxed">
+          Browse our curated opportunities above, find the role that matches your ambitions,
+          and apply instantly via WhatsApp. Our team responds within 24 hours.
+        </p>
+        <a href="#jobs" class="btn-gold gold-shimmer inline-flex items-center gap-2 px-8 py-4 rounded-full text-sm tracking-wider font-semibold">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+          </svg>
+          APPLY VIA WHATSAPP
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer id="contact" class="border-t border-gold/15 pt-16 pb-10 relative">
+  <div class="max-w-[1200px] mx-auto px-6">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-10 mb-12">
+      <div>
+        <div class="flex items-center gap-3 mb-5">
+          <div class="w-11 h-11 rounded-full border border-gold/40 flex items-center justify-center">
+            <svg class="w-5 h-5 text-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M12 2L4 7l2 10h12l2-10-8-5z"/><path d="M12 2v7M8 17l4-8 4 8"/>
+            </svg>
+          </div>
+          <div class="text-xl gold-text font-bold">Eagle Career</div>
+        </div>
+        <p class="text-sm text-cream/50 leading-relaxed max-w-xs">
+          The premier recruitment platform connecting talented professionals with Cairo's finest call center opportunities.
+        </p>
+      </div>
+
+      <div>
+        <h4 class="text-lg mb-5 text-gold font-bold">Quick Links</h4>
+        <ul class="space-y-3 text-sm text-cream/60">
+          <li><a href="#home" class="hover:text-gold transition font-medium">Home</a></li>
+          <li><a href="#jobs" class="hover:text-gold transition font-medium">Job Offers</a></li>
+          <li><a href="#how" class="hover:text-gold transition font-medium">How It Works</a></li>
+          <li><a href="#contact" class="hover:text-gold transition font-medium">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="text-lg mb-5 text-gold font-bold">Get in Touch</h4>
+        <a id="footerWhatsapp" href="#" target="_blank"
+           class="inline-flex items-center gap-3 text-sm text-cream/70 hover:text-gold transition group mb-4">
+          <span class="w-10 h-10 rounded-full border border-gold/30 flex items-center justify-center group-hover:border-gold group-hover:bg-gold/10 transition">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+            </svg>
+          </span>
+          <div>
+            <div class="font-semibold">WhatsApp Us</div>
+            <div class="text-xs text-cream/40">Fast response guaranteed</div>
+          </div>
+        </a>
+        <p class="text-xs text-cream/40 mt-4">Cairo · Egypt</p>
+      </div>
+    </div>
+
+    <div class="gold-divider mb-8"></div>
+
+    <div class="flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-cream/40">
+      <p>© 2026 Eagle Career. All rights reserved.</p>
+      <p class="flex items-center gap-2 font-medium">
+        Designed with
+        <span class="text-gold">✦</span>
+        premium minimal style
+      </p>
+    </div>
+  </div>
+</footer>
+
+<!-- Back to top -->
+<button class="back-to-top" id="backToTop" aria-label="Back to top">
+  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+    <path d="M18 15l-6-6-6 6"/>
+  </svg>
+</button>
+
+<script>
+/* ============================================================
+   CONFIGURATION — WhatsApp number (with country code, no + or 0)
+   Egypt country code: 20 → 01205072382 becomes 201205072382
+   ============================================================ */
+const WHATSAPP_NUMBER = "201205072382";
+
+/* ============================================================
+   JOB DATA
+   ============================================================ */
+const JOBS = [
+  {
+    id: 1,
+    title: "Call Center Agent",
+    company: "Teleperformance",
+    recruiter: "Sky Rise",
+    location: "New Cairo",
+    salary: "Up to 18,000 EGP NET",
+    hours: "Rotational shifts · 9 hours (incl. 1h break)",
+    femaleShift: "Females last shift 2–3 AM",
+    daysOff: "2 days off",
+    english: "B1+",
+    age: "Max 45",
+    experience: "No experience required",
+    requirements: ["Graduates", "English B1+", "Max age 45"],
+    benefits: [
+      "Transportation across Cairo & Giza",
+      "Door-to-door for females after 10 PM",
+      "Full medical & social insurance",
+      "Paid training",
+      "Career development in a global BPO leader",
+      "Gym access"
+    ],
+    transportation: "Provided across Cairo & Giza (door-to-door females after 10 PM)",
+    category: "graduates"
+  },
+  {
+    id: 2,
+    title: "French Call Center Agent (B2/C1)",
+    company: "Teleperformance",
+    recruiter: "Sky Rise",
+    location: "Qattamya",
+    salary: "27,000 EGP + 15,000 EGP Welcome Bonus",
+    hours: "Rotational shifts · 9 hours (incl. 1h break)",
+    femaleShift: "Females last shift 2/3 AM",
+    daysOff: "2 days off",
+    english: "French B2/C1",
+    age: "Max 45",
+    experience: "No experience needed",
+    requirements: ["Graduates only", "French B2/C1", "Max age 45"],
+    benefits: [
+      "Welcome bonus 15K (7,500 first + 7,500 second month)",
+      "Work From Home after 3 months",
+      "Transportation provided (door-to-door females after 10 PM)",
+      "Social & Medical Insurance",
+      "Paid training",
+      "Promotion chance after 6 months",
+      "Gym access"
+    ],
+    transportation: "Provided · Door-to-door for females after 10 PM",
+    category: "graduates"
+  },
+  {
+    id: 3,
+    title: "Customer Service Representative",
+    company: "Concentrix",
+    recruiter: "Sky Rise",
+    location: "New Cairo · Maadi · 6th October",
+    salary: "Up to 18,000 EGP NET",
+    hours: "Rotational shifts",
+    daysOff: "5 working days · 2 days off",
+    english: "B2",
+    age: "Max 40",
+    requirements: ["Graduates only", "English B2", "Max age 40"],
+    benefits: [
+      "Medical & social insurance",
+      "Paid training",
+      "Transportation provided"
+    ],
+    transportation: "Provided",
+    category: "graduates"
+  },
+  {
+    id: 4,
+    title: "English Outbound Sales",
+    company: "TTEC",
+    location: "Maadi Technology Park, Cairo",
+    salary: "Up to 24,597 EGP",
+    hours: "Rotational shifts · 9 hours (incl. break)",
+    daysOff: "2 days off per week",
+    english: "C1",
+    experience: "1–2 years Sales experience required",
+    requirements: ["English C1", "Egyptians only", "Graduates only", "1–2 years Sales experience", "Good computer skills"],
+    benefits: [
+      "Performance-based incentives & bonuses",
+      "Medical & Social Insurance",
+      "Transportation allowance / provided",
+      "Mobile allowance"
+    ],
+    transportation: "Allowance / provided",
+    category: "graduates"
+  },
+  {
+    id: 5,
+    title: "English Customer Service",
+    company: "TTEC",
+    location: "Maadi Technology Park, Cairo",
+    salary: "20,300 – 24,000 EGP Gross",
+    hours: "Rotational shifts · 9 hours (incl. break)",
+    daysOff: "2 days off per week",
+    english: "B2+",
+    age: "Max 50",
+    experience: "Minimum 6 months Customer Service",
+    requirements: ["English B2+", "Egyptians only", "Graduates only", "Max age 50", "Min 6 months CS experience", "Good computer skills"],
+    benefits: [
+      "Performance-based incentives & bonuses",
+      "Medical & Social Insurance",
+      "Transportation allowance / provided",
+      "Mobile allowance"
+    ],
+    transportation: "Allowance / provided",
+    category: "graduates"
+  },
+  {
+    id: 6,
+    title: "French Customer Service",
+    company: "TTEC",
+    location: "Maadi Technology Park, Cairo",
+    salary: "Up to 28,007 EGP Gross",
+    hours: "Rotational shifts · 9 hours",
+    daysOff: "2 days off per week",
+    english: "French B2 + English B2",
+    experience: "Minimum 6 months Customer Service",
+    requirements: ["French B2 + English B2", "Egyptians only", "Graduates & Dropouts", "Min 6 months CS experience", "Good computer skills"],
+    benefits: [
+      "Performance-based incentives & bonuses",
+      "Medical & Social Insurance",
+      "Transportation allowance / provided",
+      "Mobile allowance"
+    ],
+    transportation: "Allowance / provided",
+    category: "graduates"
+  },
+  {
+    id: 7,
+    title: "U.S. Telesales Agent",
+    company: "TTC",
+    location: "Makram Ebeid, Nasr City",
+    salary: "13,000 EGP NET (12K Basic + 1K KPIs)",
+    extraPay: "Unlimited Commissions + Monthly, Quarterly & Yearly Bonuses",
+    hours: "Fixed Shift · 3:00 PM – 11:00 PM (1h break)",
+    daysOff: "Saturday & Sunday",
+    english: "B2+",
+    age: "18 – 28",
+    experience: "No experience needed",
+    requirements: ["English B2+", "Egyptians only", "Age 18–28", "Undergraduates, Graduates, Dropouts & Gap Year welcome", "No experience needed"],
+    benefits: [
+      "Paid training & testing period",
+      "Transportation (Back-way)",
+      "Optional Medical & Social Insurance",
+      "Friendly work environment"
+    ],
+    transportation: "Back-way provided",
+    category: "both"
+  },
+  {
+    id: 8,
+    title: "Telesales Agent",
+    company: "GGO (Gulf Global Outsourcing)",
+    location: "Heliopolis / Abbassia",
+    salary: "Up to 14,000 EGP (10K NET + 2K KPIs)",
+    extraPay: "Weekly, Monthly & Quarterly Bonuses",
+    hours: "3:30 PM – 11:30 PM",
+    daysOff: "Saturday & Sunday (Mon–Fri)",
+    english: "B2 – C2",
+    age: "Max 27",
+    experience: "Strong Sales Skills required",
+    requirements: ["English B2–C2", "Strong Sales Skills", "Egyptians only", "Graduates & Undergraduates", "Max age 27"],
+    benefits: [
+      "Paid Training (5 days after passing probation)",
+      "Transportation provided for females"
+    ],
+    transportation: "Provided for females",
+    category: "both"
+  },
+  {
+    id: 9,
+    title: "Inside Sales Agent / Appointment Setter",
+    company: "Cataleads",
+    location: "Nasr City",
+    salary: "$3.5 – $5 / hour (USD via Payoneer)",
+    extraPay: "Avg 40,000–60,000 EGP/mo · Top performers $1,000–1,200+ · Uncapped bonuses",
+    hours: "5:00 PM – 2:00 AM",
+    daysOff: "Saturday & Sunday",
+    english: "C1 / C2",
+    age: "Max 35",
+    experience: "Min 6 months Cold Calling · Real Estate is a plus",
+    requirements: ["English C1/C2", "Min 6 months Cold Calling", "Real Estate experience is a plus", "Egyptians, Students, Graduates & Foreigners", "Max age 35", "Payoneer account required"],
+    benefits: [
+      "Paid training",
+      "3,000 EGP Transportation Allowance"
+    ],
+    transportation: "3,000 EGP allowance",
+    category: "both"
+  },
+  {
+    id: 10,
+    title: "Customer Service Specialist",
+    company: "Eclerx",
+    recruiter: "Skyrise",
+    location: "Maadi Technology Park",
+    salary: "20,000 – 21,000 EGP NET",
+    salaryBreakdown: "15,500 basic + 2,300 night allowance + 3,200 KPIs",
+    hours: "Rotational night & overnight shifts",
+    daysOff: "2 days off",
+    english: "B1+",
+    age: "Above 25",
+    experience: "6 months BPO preferred (fresh can apply)",
+    requirements: ["Grads / Dropouts above 25", "Egyptians only", "English B1+", "6 months BPO preferred (fresh welcome)"],
+    benefits: [
+      "Medical insurance — 200,000 EGP annual coverage",
+      "Family medical insurance included",
+      "Door-to-door transportation from designated collection points"
+    ],
+    transportation: "Door-to-door from collection points",
+    category: "graduates"
+  },
+  {
+    id: 11,
+    title: "Tax Sales Closer (WFH)",
+    company: "Dial Expert",
+    location: "Remote (Work From Home)",
+    salary: "15,000 EGP",
+    extraPay: "$15 – $20 commission per closed sale (Uncapped)",
+    hours: "6:00 PM – 3:00 AM (1h break)",
+    daysOff: "As assigned",
+    english: "Strong English",
+    requirements: ["Strong English", "Sales skills"],
+    benefits: [
+      "Paid training",
+      "Structured onboarding",
+      "Career growth opportunities",
+      "Work From Home"
+    ],
+    transportation: "Remote / WFH",
+    category: "both"
+  },
+  {
+    id: 12,
+    title: "Sales Specialist / Closer (WFH)",
+    company: "Dial Expert",
+    location: "Remote (Work From Home)",
+    salary: "Full-Time: 18,000 EGP · Part-Time: 7,000 EGP",
+    extraPay: "$20 commission per closed deal",
+    hours: "Full-Time: 6:00 PM – 3:00 AM · Part-Time: 6 hours/day",
+    daysOff: "Monday – Friday",
+    english: "Strong English",
+    experience: "Sales / Closing experience preferred",
+    requirements: ["Strong English & Sales Skills", "Sales/Closing experience preferred"],
+    benefits: [
+      "Daily & Weekly Bonuses",
+      "Monthly SPIFs",
+      "Paid Training",
+      "Paid Annual & Sick Leave",
+      "Career Growth",
+      "Work From Home"
+    ],
+    transportation: "Remote / WFH",
+    category: "both"
+  },
+  {
+    id: 13,
+    title: "U.S. Telesales Representative",
+    company: "Vitrin Clinic",
+    location: "Almaza, Heliopolis, Cairo",
+    salary: "17,500 EGP + Commissions (Junior)",
+    extraPay: "After 3-month probation: 20,000 EGP NET + 5,000 KPIs + Commissions",
+    hours: "10:00 PM – 7:00 AM (1h break)",
+    daysOff: "Sunday – Thursday + First Saturday of each month",
+    english: "B2+",
+    age: "24 – 32",
+    experience: "Sales experience is a must",
+    requirements: ["English B2+", "Graduates only", "Egyptians & Foreigners with valid work permit", "Sales experience required", "Age 24–32"],
+    benefits: [
+      "Commission-based earnings",
+      "Career progression after probation"
+    ],
+    category: "graduates"
+  },
+  {
+    id: 14,
+    title: "Customer Service — AT&T Account",
+    company: "Sutherland",
+    location: "Cairo",
+    salary: "17,000 EGP NET (incl. 15% KPIs)",
+    hours: "Rotational shifts",
+    daysOff: "2 days off",
+    english: "Solid B2",
+    age: "Max 35",
+    requirements: ["English Solid B2", "Graduates only", "Egyptians only", "Max age 35"],
+    benefits: [
+      "KPI-based earnings",
+      "Global BPO environment"
+    ],
+    category: "graduates"
+  },
+  {
+    id: 15,
+    title: "Customer Service — DTV Account",
+    company: "Sutherland",
+    location: "Cairo",
+    salary: "21,000 EGP NET (incl. 15% KPIs)",
+    hours: "Rotational shifts",
+    daysOff: "2 days off",
+    english: "Solid B2",
+    age: "Max 35",
+    experience: "Experience preferred",
+    requirements: ["English Solid B2", "Graduates only", "Egyptians only", "Max age 35", "Experience preferred"],
+    benefits: [
+      "KPI-based earnings",
+      "Global BPO environment"
+    ],
+    category: "graduates"
+  },
+  {
+    id: 16,
+    title: "Chat Support Agent",
+    company: "Octopus",
+    location: "Alexandria (Montazah) · Cairo (Nasr City)",
+    salary: "Up to 8,000 EGP NET (incl. KPIs)",
+    hours: "Rotational shifts",
+    daysOff: "5 working days · 2 days off",
+    english: "B1+",
+    age: "Max 40",
+    experience: "Fresh graduates welcome",
+    requirements: ["English B1+", "Egyptian Graduates only", "Max age 40", "Males preferred"],
+    benefits: [
+      "Paid training",
+      "Medical & Social Insurance",
+      "2,000 EGP Transportation Allowance",
+      "Learning & Development programs",
+      "Fast promotions (within 6 months)"
+    ],
+    transportation: "2,000 EGP allowance",
+    category: "graduates"
+  }
+];
+
+/* ============================================================
+   ICONS
+   ============================================================ */
+const ICONS = {
+  building: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 9h.01M9 13h.01M9 17h.01M15 9h.01M15 13h.01M15 17h.01"/></svg>',
+  mapPin: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>',
+  coin: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v12M15 9.5c0-1.38-1.34-2.5-3-2.5s-3 1.12-3 2.5 1.34 2.5 3 2.5 3 1.12 3 2.5-1.34 2.5-3 2.5"/></svg>',
+  clock: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>',
+  calendar: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>',
+  globe: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>',
+  user: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>',
+  gift: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><line x1="12" y1="22" x2="12" y2="7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg>',
+  bus: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 6v6M15 6v6M2 12h19.6M18 18h3s.5-1.7.8-2.8c.1-.4.2-.8.2-1.2 0-.4-.1-.8-.2-1.2l-1.4-5C20.1 6.8 19.1 6 18 6H4a2 2 0 0 0-2 2v10h3M6 18h12"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>',
+  briefcase: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>',
+  check: '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>',
+  whatsapp: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>'
+};
+
+/* ============================================================
+   RENDER
+   ============================================================ */
+function buildDetailRow(icon, label, value) {
+  if (!value) return '';
+  return `
+    <div class="detail-row">
+      <div class="detail-icon">${icon}</div>
+      <div class="flex-1 min-w-0">
+        <div class="text-[10px] uppercase tracking-[0.15em] text-cream/40 mb-0.5 font-semibold">${label}</div>
+        <div class="text-sm text-cream/90">${value}</div>
+      </div>
+    </div>
+  `;
+}
+
+function buildJobCard(job) {
+  let categoryTag = '';
+  if (job.category === 'both') {
+    categoryTag = '<span class="tag-chip">Students & Graduates</span>';
+  } else if (job.category === 'students') {
+    categoryTag = '<span class="tag-chip student">Students</span>';
+  } else {
+    categoryTag = '<span class="tag-chip graduate">Graduates</span>';
+  }
+
+  const recruiterLine = job.recruiter
+    ? `<div class="text-xs text-cream/40 mt-1 font-medium">via ${job.recruiter}</div>` : '';
+
+  const salaryBreakdown = job.salaryBreakdown
+    ? `<div class="text-xs text-cream/50 mt-1">${job.salaryBreakdown}</div>` : '';
+
+  const extraPay = job.extraPay
+    ? buildDetailRow(ICONS.gift, 'Extra Earnings', job.extraPay) : '';
+
+  const femaleShift = job.femaleShift
+    ? buildDetailRow(ICONS.user, 'Female Shift', job.femaleShift) : '';
+
+  const age = job.age ? buildDetailRow(ICONS.user, 'Age', job.age) : '';
+  const experience = job.experience && job.experience !== 'Not specified'
+    ? buildDetailRow(ICONS.briefcase, 'Experience', job.experience) : '';
+  const transport = job.transportation
+    ? buildDetailRow(ICONS.bus, 'Transportation', job.transportation) : '';
+
+  const benefitsList = job.benefits && job.benefits.length
+    ? `
+      <div class="pt-4 mt-2 border-t border-gold/10">
+        <div class="flex items-center gap-2 mb-3">
+          <svg class="w-4 h-4 text-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 6L9 17l-5-5"/></svg>
+          <span class="text-[10px] uppercase tracking-[0.15em] text-gold font-semibold">Benefits & Perks</span>
+        </div>
+        <div class="space-y-1">
+          ${job.benefits.map(b => `
+            <div class="benefit-item">
+              ${ICONS.check}
+              <span>${b}</span>
+            </div>
+          `).join('')}
+        </div>
+      </div>
+    ` : '';
+
+  // ✦ SHORT PROFESSIONAL WHATSAPP MESSAGE
+  const whatsappMsg = encodeURIComponent(`Apply: ${job.title}`);
+  const whatsappLink = `https://wa.me/${WHATSAPP_NUMBER}?text=${whatsappMsg}`;
+
+  return `
+    <article class="job-card p-7 md:p-8" data-category="${job.category}" data-title='${job.title.toLowerCase()}' data-company='${job.company.toLowerCase()}' data-salary='${job.salary.toLowerCase()}'>
+      <div class="mb-6 relative z-10">
+        <div class="flex items-start justify-between gap-4 mb-4">
+          <div class="flex-1">
+            ${categoryTag}
+          </div>
+          <div class="w-10 h-10 rounded-full border border-gold/30 flex items-center justify-center flex-shrink-0">
+            <svg class="w-5 h-5 text-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M12 2L4 7l2 10h12l2-10-8-5z"/><path d="M12 2v7"/>
+            </svg>
+          </div>
+        </div>
+
+        <h3 class="text-2xl md:text-3xl font-bold text-cream leading-tight mb-2 tracking-tight">
+          ${job.title}
+        </h3>
+        <div class="flex items-center gap-2 text-sm text-gold font-semibold">
+          <span class="w-4 h-4">${ICONS.building}</span>
+          <span>${job.company}</span>
+        </div>
+        ${recruiterLine}
+      </div>
+
+      <div class="space-y-0 relative z-10">
+        ${buildDetailRow(ICONS.mapPin, 'Location', job.location)}
+        ${buildDetailRow(ICONS.coin, 'Salary', job.salary)}
+        ${salaryBreakdown}
+        ${extraPay}
+        ${buildDetailRow(ICONS.clock, 'Working Hours', job.hours)}
+        ${femaleShift}
+        ${buildDetailRow(ICONS.calendar, 'Days Off', job.daysOff)}
+        ${buildDetailRow(ICONS.globe, 'English Level', job.english)}
+        ${age}
+        ${experience}
+        ${transport}
+      </div>
+
+      ${benefitsList}
+
+      <a href="${whatsappLink}" target="_blank" rel="noopener"
+         class="btn-gold gold-shimmer mt-7 w-full inline-flex items-center justify-center gap-2 py-3.5 rounded-full text-sm tracking-wider font-semibold relative z-10">
+        <span class="w-4 h-4">${ICONS.whatsapp}</span>
+        APPLY NOW
+      </a>
+    </article>
+  `;
+}
+
+/* ============================================================
+   INIT
+   ============================================================ */
+const grid = document.getElementById('jobsGrid');
+const noResults = document.getElementById('noResults');
+const resultCount = document.getElementById('resultCount');
+const sectionHeader = document.getElementById('sectionHeader');
+const sectionIcon = document.getElementById('sectionIcon');
+const sectionTitle = document.getElementById('sectionTitle');
+const sectionSubtitle = document.getElementById('sectionSubtitle');
+
+grid.innerHTML = JOBS.map(buildJobCard).join('');
+
+let activeFilter = 'all';
+const searchTitle = document.getElementById('searchTitle');
+const searchCompany = document.getElementById('searchCompany');
+const searchSalary = document.getElementById('searchSalary');
+
+const SECTION_INFO = {
+  all: { icon: '✦', title: 'All Opportunities', subtitle: 'Explore every curated position across our partner companies.' },
+  students: { icon: '🎓', title: 'Opportunities for Students', subtitle: 'Flexible roles welcoming undergraduates, gap-year students, and those balancing studies with work.' },
+  graduates: { icon: '🎖️', title: 'Opportunities for Graduates', subtitle: 'Premium positions designed for qualified graduates ready to launch their professional careers.' }
+};
+
+function updateSectionHeader() {
+  const info = SECTION_INFO[activeFilter];
+  sectionIcon.textContent = info.icon;
+  sectionTitle.textContent = info.title;
+  sectionSubtitle.textContent = info.subtitle;
+  sectionHeader.classList.remove('hidden');
+}
+
+function applyFilters() {
+  const cards = grid.querySelectorAll('.job-card');
+  const t = searchTitle.value.trim().toLowerCase();
+  const c = searchCompany.value.trim().toLowerCase();
+  const s = searchSalary.value.trim().toLowerCase();
+
+  let visible = 0;
+  cards.forEach(card => {
+    const cat = card.dataset.category;
+    const title = card.dataset.title;
+    const company = card.dataset.company;
+    const salary = card.dataset.salary;
+
+    let matchFilter = false;
+    if (activeFilter === 'all') matchFilter = true;
+    else if (activeFilter === 'students') matchFilter = (cat === 'students' || cat === 'both');
+    else if (activeFilter === 'graduates') matchFilter = (cat === 'graduates' || cat === 'both');
+
+    const matchTitle = !t || title.includes(t);
+    const matchCompany = !c || company.includes(c);
+    const matchSalary = !s || salary.includes(s);
+
+    if (matchFilter && matchTitle && matchCompany && matchSalary) {
+      card.style.display = '';
+      visible++;
+    } else {
+      card.style.display = 'none';
+    }
+  });
+
+  resultCount.innerHTML = `Showing <span class="text-gold">${visible}</span> opportunit${visible === 1 ? 'y' : 'ies'}`;
+  noResults.classList.toggle('hidden', visible > 0);
+  grid.classList.toggle('hidden', visible === 0);
+
+  if (activeFilter !== 'all') updateSectionHeader();
+  else sectionHeader.classList.add('hidden');
+}
+
+// Filter pills
+document.querySelectorAll('.filter-pill').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.filter-pill').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    activeFilter = btn.dataset.filter;
+    applyFilters();
+    document.getElementById('jobs').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+});
+
+// Search inputs
+[searchTitle, searchCompany, searchSalary].forEach(input => {
+  input.addEventListener('input', applyFilters);
+});
+
+// Mobile menu
+const menuBtn = document.getElementById('menuBtn');
+const mobileMenu = document.getElementById('mobileMenu');
+menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('open'));
+mobileMenu.querySelectorAll('a').forEach(a => {
+  a.addEventListener('click', () => mobileMenu.classList.remove('open'));
+});
+
+// Footer WhatsApp
+const footerWA = document.getElementById('footerWhatsapp');
+footerWA.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent("Apply: Eagle Career")}`;
+
+/* ============================================================
+   SCROLL EFFECTS
+   ============================================================ */
+const navbar = document.getElementById('navbar');
+const scrollProgress = document.getElementById('scrollProgress');
+const backToTop = document.getElementById('backToTop');
+
+window.addEventListener('scroll', () => {
+  const scrollY = window.scrollY;
+  const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+  const progress = (scrollY / docHeight) * 100;
+  scrollProgress.style.width = progress + '%';
+
+  if (scrollY > 50) navbar.classList.add('scrolled');
+  else navbar.classList.remove('scrolled');
+
+  if (scrollY > 500) backToTop.classList.add('visible');
+  else backToTop.classList.remove('visible');
+});
+
+backToTop.addEventListener('click', () => {
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+
+/* ============================================================
+   REVEAL ON SCROLL
+   ============================================================ */
+const revealObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      revealObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.1 });
+
+document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+/* ============================================================
+   ANIMATED COUNTERS
+   ============================================================ */
+const counterObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (!entry.isIntersecting) return;
+    const el = entry.target;
+    const target = parseInt(el.dataset.count);
+    const duration = 1500;
+    const start = performance.now();
+    const tick = (now) => {
+      const p = Math.min(1, (now - start) / duration);
+      const eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = Math.floor(target * eased) + '+';
+      if (p < 1) requestAnimationFrame(tick);
+      else el.textContent = target + '+';
+    };
+    requestAnimationFrame(tick);
+    counterObserver.unobserve(el);
+  });
+}, { threshold: 0.5 });
+
+document.querySelectorAll('[data-count]').forEach(el => counterObserver.observe(el));
+</script>
+
+</body>
+</html>
